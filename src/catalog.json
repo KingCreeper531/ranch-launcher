@@ -2,7 +2,7 @@
   {
     "id": "youtube-music",
     "name": "YouTube Music",
-    "tagline": "Ad-free YouTube Music with Discord status, My Music, Spotify import and a free Song / Video switch.",
+    "tagline": "Ad-free YouTube Music with Jam, Discord status, My Music, Spotify import and a free Song / Video switch.",
     "repo": "KingCreeper531/youtube-music-desktop",
     "android": {
       "assetPattern": "^YouTube-Music-Android-[0-9.]+\\.apk$",
@@ -76,6 +76,13 @@
         "default": true,
         "label": "Show what I'm listening to",
         "help": "Your Discord status shows the song, artist and cover"
+      },
+      {
+        "key": "jamOnDiscord",
+        "type": "toggle",
+        "default": false,
+        "label": "\"Join Jam\" button",
+        "help": "Starts a Jam whenever you listen. Anyone who can see your Discord status can join and hear what you play"
       },
       {
         "key": "discordClientId",
